@@ -1,4 +1,4 @@
-# Welcome to the cmsis-pack-eclipse wiki!
+# Welcome to the CMSIS-PACK for Eclipse wiki!
 ## Cortex Microcontroller Software Interface Standard (CMSIS)
 The CMSIS enables consistent and simple software interfaces to the processor for interface peripherals, real-time operating systems, and middleware. It simplifies software re-use, reducing the learning curve for new microcontroller developers and cutting the time-to-market for devices.
 
@@ -17,5 +17,5 @@ The complete file collection along with the PDSC file is shipped in ZIP-format a
 ## Eclipse Plug-In:
 This public repository is intended to make the content of Software Packs accessible within the Eclipse environment, without the need to implement the basic infrastructure for processing the information contained in the PDSC files. 
 
-Feel free to provide feedback below.
+Create an Issue in order to provide feedback.
 
